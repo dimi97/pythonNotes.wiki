@@ -2,6 +2,8 @@ Welcome to the pythonNotes wiki!
 
 These are my notes used for tutoring the Python Programming language. If you are interested in a translation of my Lessons, feel free to e-mail me at dimi.pozoukidis@gmail.com
 
+![gom_elearning-python-for-beginners_teaser](https://user-images.githubusercontent.com/38851216/135466736-8f1f4405-405b-4709-996a-f57416621a4d.jpg)
+
 1. Introduction - What you can do with Python
 https://colab.research.google.com/drive/19SFSUr56kTCkytzl5gOl_Ev-noajrL8j
 
