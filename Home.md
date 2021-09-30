@@ -25,7 +25,7 @@ https://colab.research.google.com/drive/1doOfEI_aCSvA7YpSQn1kffB6rGH7XINn
 7. Data structures
 https://colab.research.google.com/drive/1lDYyYAJM36GJX72LN5iKXFy3H1mnXw5a
 
-8. Recurring Functions
+8. Recursive Functions
 https://colab.research.google.com/drive/1WgQMKbw8tOuQc_pRuSpG5siqMRXHx4H8
 
 9. OOP
